@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: POWER
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 4D B2 00 00
+#
+name: MUTE
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 43 BC 00 00
+#
+name: PAIR
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 1C E3 00 00
+#
+name: INPUT
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 1D E2 00 00
+#
+name: VOL+
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 0B F4 00 00
+#
+name: VOL-
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 0E F1 00 00
+#
+name: PLAY_PAUSE
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 0D F2 00 00
+#
+name: PREV
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 11 EE 00 00
+#
+name: NEXT
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 10 EF 00 00
+#
+name: MUSIC
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 45 BA 00 00
+#
+name: NEWS
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 4E B1 00 00
+#
+name: MOVIE
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 47 B8 00 00
+#
+name: TREB+
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 1A E5 00 00
+#
+name: 3D
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 4C B3 00 00
+#
+name: BASS+
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 17 E8 00 00
+#
+name: TREB-
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 42 BD 00 00
+#
+name: RESET
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 0D F2 00 00
+#
+name: BASS-
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 18 E7 00 00

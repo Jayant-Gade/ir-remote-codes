@@ -1,0 +1,22 @@
+{
+  "Zebronics ZEB-JUKE BAR 3500": {
+    "POWER": "0xC16DB24D",
+    "MUTE": "0xC16DC23D",
+    "PAIR": "0xC16D38C7",
+    "INPUT": "0xC16DB847",
+    "VOL+": "0xC16DD02F",
+    "VOL-": "0xC16D708F",
+    "PLAY_PAUSE": "0xC16DB04F",
+    "PREV": "0xC16D8877",
+    "NEXT": "0xC16D08F7",
+    "MUSIC": "0xC16DA25D",
+    "NEWS": "0xC16D728D",
+    "MOVIE": "0xC16DE21D",
+    "TREB+": "0xC16D58A7",
+    "3D": "0xC16D32CD",
+    "BASS+": "0xC16DE817",
+    "TREB-": "0xC16D42BD",
+    "RESET": "0xC16DB04F",
+    "BASS-": "0xC16D18E7"
+  }
+}

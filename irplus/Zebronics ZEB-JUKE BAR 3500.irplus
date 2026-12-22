@@ -1,0 +1,31 @@
+<irplus>
+  <device manufacturer="Zebronics" model="ZEB-JUKE BAR 3500" columns="3" format="WINLIRC_NEC1">
+    <button label="POWER" backgroundColor="FFFF4444">0xC16DB24D</button>
+    <space/>
+    <button label="MUTE">0xC16DC23D</button>
+
+    <button label="PAIR">0xC16D38C7</button>
+    <button label="VOL+">0xC16DD02F</button>
+    <button label="INPUT">0xC16DB847</button>
+
+    <button label="PREV">0xC16D8877</button>
+    <button label="PLAY/PAUSE">0xC16DB04F</button>
+    <button label="NEXT">0xC16D08F7</button>
+
+    <space/>
+    <button label="VOL-">0xC16D708F</button>
+    <space/>
+
+    <button label="MUSIC" backgroundColor="FF0044FF">0xC16DA25D</button>
+    <button label="NEWS" backgroundColor="FF0044FF">0xC16D728D</button>
+    <button label="MOVIE" backgroundColor="FF0044FF">0xC16DE21D</button>
+
+    <button label="TREB+">0xC16D58A7</button>
+    <button label="3D" backgroundColor="FF0044FF">0xC16D32CD</button>
+    <button label="BASS+">0xC16DE817</button>
+
+    <button label="TREB-">0xC16D42BD</button>
+    <button label="RESET">0xC16DB04F</button>
+    <button label="BASS-">0xC16D18E7</button>
+  </device>
+</irplus>
