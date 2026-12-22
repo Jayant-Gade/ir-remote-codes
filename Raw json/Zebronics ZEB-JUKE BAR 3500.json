@@ -1,5 +1,7 @@
 {
-  "Zebronics ZEB-JUKE BAR 3500": {
+  "name": "Zebronics ZEB-JUKE BAR 3500",
+  "protocol": "NEC (32-bit)",
+  "keys": {
     "POWER": "0xC16DB24D",
     "MUTE": "0xC16DC23D",
     "PAIR": "0xC16D38C7",

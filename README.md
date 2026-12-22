@@ -12,10 +12,10 @@ IR remote control codes captured with an ESP32-S3, ready to import into **IR Bla
 
 ## Downloads
 
-| Device | Device Type | IR Blaster Remote | irplus | Flipper Zero | Raw JSON |
+| Device | Type / Protocol | IR Blaster Remote | irplus | Flipper Zero | Raw JSON |
 | --- | :---: | :---: | :---: | :---: | :---: |
-| Zebronics ZEB-JUKE BAR 3500 | Speaker | [Download](https://raw.githubusercontent.com/Jayant-Gade/ir-remote-codes/main/IR%20Blaster%20Remote/Zebronics%20ZEB-JUKE%20BAR%203500.json) ⭐ | [Download](https://raw.githubusercontent.com/Jayant-Gade/ir-remote-codes/main/irplus/Zebronics%20ZEB-JUKE%20BAR%203500.irplus) ⭐ | [Download](https://raw.githubusercontent.com/Jayant-Gade/ir-remote-codes/main/Flipper%20Zero/Zebronics%20ZEB-JUKE%20BAR%203500.ir) | [Download](https://raw.githubusercontent.com/Jayant-Gade/ir-remote-codes/main/Raw%20json/Zebronics%20ZEB-JUKE%20BAR%203500.json) |
-| TCL C61B | TV | _Coming soon_ | _Coming soon_ | _Coming soon_ | _Coming soon_ |
+| Zebronics ZEB-JUKE BAR 3500 | Speaker (NEC) | [Download](https://raw.githubusercontent.com/Jayant-Gade/ir-remote-codes/main/IR%20Blaster%20Remote/Zebronics%20ZEB-JUKE%20BAR%203500.json) ⭐ | [Download](https://raw.githubusercontent.com/Jayant-Gade/ir-remote-codes/main/irplus/Zebronics%20ZEB-JUKE%20BAR%203500.irplus) ⭐ | [Download](https://raw.githubusercontent.com/Jayant-Gade/ir-remote-codes/main/Flipper%20Zero/Zebronics%20ZEB-JUKE%20BAR%203500.ir) | [Download](https://raw.githubusercontent.com/Jayant-Gade/ir-remote-codes/main/Raw%20json/Zebronics%20ZEB-JUKE%20BAR%203500.json) |
+| TCL 55C61B TV | TV (NIKAI) | [Download](https://raw.githubusercontent.com/Jayant-Gade/ir-remote-codes/main/IR%20Blaster%20Remote/TCL%2055C61B%20TV.json) ⭐ | [Download](https://raw.githubusercontent.com/Jayant-Gade/ir-remote-codes/main/irplus/TCL%2055C61B%20TV.irplus) ⭐ | [Download](https://raw.githubusercontent.com/Jayant-Gade/ir-remote-codes/main/Flipper%20Zero/TCL%2055C61B%20TV.ir) | [Download](https://raw.githubusercontent.com/Jayant-Gade/ir-remote-codes/main/Raw%20json/TCL%2055C61B%20TV.json) |
 
 ## Quick Usage
 
@@ -30,6 +30,10 @@ IR remote control codes captured with an ESP32-S3, ready to import into **IR Bla
 - The **irplus** and **Flipper Zero** files are converted from the **IR Blaster Remote** files and are not guaranteed to work correctly in all cases.
 - In the source `Zebronics ZEB-JUKE BAR 3500.json`, `PLAY_PAUSE` and `RESET` share the same code (`0xC16DB04F`).
 
+
+## Disclaimer
+
+All product names, brand names, and trademarks (such as Netflix, YouTube, Prime Video, Sony Liv, TCL, Zebronics, Flipper Zero, etc.) mentioned in this repository or inside the remote files are the property of their respective owners. They are used solely for identification and button-labeling purposes. This repository is not affiliated with, endorsed by, or sponsored by any of those companies.
 
 ## License
 
